@@ -1,0 +1,57 @@
+# Virtual environment directories
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python environments
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.jupyter/
+
+# Large files (optional - uncomment if you have very large data files)
+# *.csv
+# data/*.csv
+
+# Generated outputs (optional - uncomment if you want to track outputs)
+# outputs/
+# outputs/charts/
+
+# IDE specific
+*.sublime-text-3
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Windows
+.lnk
